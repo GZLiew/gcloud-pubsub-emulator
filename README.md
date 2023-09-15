@@ -1,7 +1,12 @@
 gcloud-pubsub-emulator
 ======================
 
-|dockerpulls|
+Deploy to gcr
+-------------
+
+```bash
+gcloud builds submit --config ".cloudbuild/cloudbuild.gcloud-pubsub-emulator.yaml" .
+```
 
 Description
 -----------
