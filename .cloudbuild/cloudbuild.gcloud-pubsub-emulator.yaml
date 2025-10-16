@@ -23,7 +23,7 @@ images:
   - ${_IMAGE_TAG}
 
 options:
-  dynamic_substitutions: true
+  dynamicSubstitutions: true
 
 substitutions:
   _LOCATION: us-central1
