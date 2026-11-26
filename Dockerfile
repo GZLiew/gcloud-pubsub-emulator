@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.3
-FROM curlimages/curl:latest as fetcher
+FROM curlimages/curl:8.23.0@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93 as fetcher
 
 ARG WAITFOR_VERSION=2.2.4
 RUN curl -vsSLo /tmp/wait-for "https://github.com/eficode/wait-for/releases/download/v${WAITFOR_VERSION}/wait-for"
